@@ -1,0 +1,5 @@
+{
+  "name": "Kit Anak B.A.K.A.T.",
+  "description": "Bimbingan Arah Kerjaya Anak Teristimewa - A gamified RIASEC career assessment for SEN students.",
+  "requestFramePermissions": ["microphone"]
+}
